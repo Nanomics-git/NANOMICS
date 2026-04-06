@@ -2,7 +2,7 @@
   "name": "Nanomics",
   "symbol": "NANOMICS",
   "description": "Nanomics — molecular abundance. Official utility token for the Nanomics film and franchise. Feed it.",
-  "image": "REPLACE_WITH_PUBLIC_HTTPS_URL_TO_nanomics_logo.png_AFTER_UPLOAD",
+  "image": "https://github.com/Nanomics-git/NANOMICS/blob/main/nanomics_logo_phantom_square.png",
   "external_url": "https://nanomics.com",
   "attributes": [],
   "properties": {
